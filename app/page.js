@@ -12,7 +12,7 @@ import {
 } from "react-icons/si";
 
 const EMAIL = "niikkunjmiglani@gmail.com";
-const RESUME = "/Cyber_resume_nikunj.pdf";
+const RESUME = "/Cyber_resume_nikunj-2.pdf";
 const GH = "https://github.com/Nikunjmiglani";
 
 const projects = [
