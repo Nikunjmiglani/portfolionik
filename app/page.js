@@ -12,7 +12,7 @@ import {
 } from "react-icons/si";
 
 const EMAIL = "niikkunjmiglani@gmail.com";
-const RESUME = "/nikunj_miglani_resume.pdf";
+const RESUME = "/Cyber_resume_nikunj.pdf";
 const GH = "https://github.com/Nikunjmiglani";
 
 const projects = [
@@ -22,6 +22,8 @@ const projects = [
     desc: "Wazuh SIEM lab with custom rules for SSH brute-force and privilege escalation, plus a Python alert enrichment pipeline." },
   { title: "Quizzkr", tag: "Development", tech: "Next.js · Prisma · NeonDB · NextAuth", img: "/quizzkr.png", live: "https://quizzkr.vercel.app", repo: `${GH}/quizz`,
     desc: "Online exam platform with role-based access, timers, tab-switch detection and suspicious-activity logging." },
+  { title: "AI Risk Manager", tag: "Data & ML", tech: "Python · scikit-learn · NetworkX · FastAPI · Next.js", repo: `${GH}/risk-manager`,
+    desc: "Explainable payment fraud system built for the Razorpay Buildathon, combining ML, rules and fraud-ring detection to pass, verify, hold or block transactions." },
   { title: "FraudGuard", tag: "Data & ML", tech: "Python · XGBoost · MLflow · FastAPI", repo: `${GH}/fraudgaurd`,
     desc: "Fraud detection pipeline over 283K+ transactions, with experiment tracking, a Dockerised API and CI." },
   { title: "FinSight", tag: "Data & ML", tech: "PostgreSQL · SQL · Power BI", repo: `${GH}/finsight`,

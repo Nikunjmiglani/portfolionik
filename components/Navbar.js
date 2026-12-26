@@ -293,7 +293,7 @@ export default function Navbar() {
             <div className="nm-status-dot" />
             <span>Available</span>
           </div>
-          <a href="/nikunj_miglani_resume.pdf" download className="nm-resume">
+          <a href="/Cyber_resume_nikunj.pdf" download className="nm-resume">
             Get Resume ↓
           </a>
           <button
@@ -390,7 +390,7 @@ export default function Navbar() {
 
             {/* CV */}
             <motion.a
-              href="/nikunj_miglani_resume.pdf"
+              href="/Cyber_resume_nikunj.pdf"
               download
               className="nm-panel-cv"
               initial={{ opacity: 0 }}
